@@ -123,3 +123,4 @@ It accepts raw binary images (`.bin`), the same files produced by the ESP-IDF bu
 Espressif Esptool is developed and distributed by Espressif Systems. ESP32 and ESP8266 are trademarks of Espressif Systems. This page documents command usage for the Windows binary; refer to the official repository for the license and version history.
 
 <!-- m:0ee284343d -->
+
